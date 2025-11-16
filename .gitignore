@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+firebase-service-account.json
+tgs-firebase-account.json
+mchs-firebase-account.json
